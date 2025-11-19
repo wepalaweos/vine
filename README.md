@@ -1,25 +1,27 @@
-<img src=https://github.com/microsoft/LightGBM/blob/master/docs/logo/LightGBM_logo_black_text.svg width=300 />
+# Storage-Drive-For-Enterprises
+
+<img src=https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/docs/logo/Storage-Drive-For-Enterprises_logo_black_text.svg width=300 />
 
 Light Gradient Boosting Machine
 ===============================
 
-[![Python-package GitHub Actions Build Status](https://github.com/microsoft/LightGBM/actions/workflows/python_package.yml/badge.svg?branch=master)](https://github.com/microsoft/LightGBM/actions/workflows/python_package.yml)
-[![R-package GitHub Actions Build Status](https://github.com/microsoft/LightGBM/actions/workflows/r_package.yml/badge.svg?branch=master)](https://github.com/microsoft/LightGBM/actions/workflows/r_package.yml)
-[![CUDA Version GitHub Actions Build Status](https://github.com/microsoft/LightGBM/actions/workflows/cuda.yml/badge.svg?branch=master)](https://github.com/microsoft/LightGBM/actions/workflows/cuda.yml)
-[![Static Analysis GitHub Actions Build Status](https://github.com/microsoft/LightGBM/actions/workflows/static_analysis.yml/badge.svg?branch=master)](https://github.com/microsoft/LightGBM/actions/workflows/static_analysis.yml)
-[![Azure Pipelines Build Status](https://lightgbm-ci.visualstudio.com/lightgbm-ci/_apis/build/status/Microsoft.LightGBM?branchName=master)](https://lightgbm-ci.visualstudio.com/lightgbm-ci/_build/latest?definitionId=1)
-[![Appveyor Build Status](https://ci.appveyor.com/api/projects/status/1ys5ot401m0fep6l/branch/master?svg=true)](https://ci.appveyor.com/project/guolinke/lightgbm/branch/master)
-[![Documentation Status](https://readthedocs.org/projects/lightgbm/badge/?version=latest)](https://lightgbm.readthedocs.io/)
-[![Link checks](https://github.com/microsoft/LightGBM/actions/workflows/linkchecker.yml/badge.svg?branch=master)](https://github.com/microsoft/LightGBM/actions/workflows/linkchecker.yml)
-[![License](https://img.shields.io/github/license/microsoft/lightgbm.svg)](https://github.com/microsoft/LightGBM/blob/master/LICENSE)
+[![Python-package GitHub Actions Build Status](https://github.com/microsoft/Storage-Drive-For-Enterprises/actions/workflows/python_package.yml/badge.svg?branch=master)](https://github.com/microsoft/Storage-Drive-For-Enterprises/actions/workflows/python_package.yml)
+[![R-package GitHub Actions Build Status](https://github.com/microsoft/Storage-Drive-For-Enterprises/actions/workflows/r_package.yml/badge.svg?branch=master)](https://github.com/microsoft/Storage-Drive-For-Enterprises/actions/workflows/r_package.yml)
+[![CUDA Version GitHub Actions Build Status](https://github.com/microsoft/Storage-Drive-For-Enterprises/actions/workflows/cuda.yml/badge.svg?branch=master)](https://github.com/microsoft/Storage-Drive-For-Enterprises/actions/workflows/cuda.yml)
+[![Static Analysis GitHub Actions Build Status](https://github.com/microsoft/Storage-Drive-For-Enterprises/actions/workflows/static_analysis.yml/badge.svg?branch=master)](https://github.com/microsoft/Storage-Drive-For-Enterprises/actions/workflows/static_analysis.yml)
+[![Azure Pipelines Build Status](https://Storage-Drive-For-Enterprises-ci.visualstudio.com/Storage-Drive-For-Enterprises-ci/_apis/build/status/Microsoft.Storage-Drive-For-Enterprises?branchName=master)](https://Storage-Drive-For-Enterprises-ci.visualstudio.com/Storage-Drive-For-Enterprises-ci/_build/latest?definitionId=1)
+[![Appveyor Build Status](https://ci.appveyor.com/api/projects/status/1ys5ot401m0fep6l/branch/master?svg=true)](https://ci.appveyor.com/project/guolinke/Storage-Drive-For-Enterprises/branch/master)
+[![Documentation Status](https://readthedocs.org/projects/Storage-Drive-For-Enterprises/badge/?version=latest)](https://Storage-Drive-For-Enterprises.readthedocs.io/)
+[![Link checks](https://github.com/microsoft/Storage-Drive-For-Enterprises/actions/workflows/linkchecker.yml/badge.svg?branch=master)](https://github.com/microsoft/Storage-Drive-For-Enterprises/actions/workflows/linkchecker.yml)
+[![License](https://img.shields.io/github/license/microsoft/Storage-Drive-For-Enterprises.svg)](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/LICENSE)
 [![EffVer Versioning](https://img.shields.io/badge/version_scheme-EffVer-0097a7)](https://jacobtomlinson.dev/effver)
-[![Python Versions](https://img.shields.io/pypi/pyversions/lightgbm.svg?logo=python&logoColor=white)](https://pypi.org/project/lightgbm)
-[![PyPI Version](https://img.shields.io/pypi/v/lightgbm.svg?logo=pypi&logoColor=white)](https://pypi.org/project/lightgbm)
-[![conda Version](https://img.shields.io/conda/vn/conda-forge/lightgbm?logo=conda-forge&logoColor=white&label=conda)](https://anaconda.org/conda-forge/lightgbm)
-[![CRAN Version](https://www.r-pkg.org/badges/version/lightgbm)](https://cran.r-project.org/package=lightgbm)
-[![NuGet Version](https://img.shields.io/nuget/v/lightgbm?logo=nuget&logoColor=white)](https://www.nuget.org/packages/LightGBM)
+[![Python Versions](https://img.shields.io/pypi/pyversions/Storage-Drive-For-Enterprises.svg?logo=python&logoColor=white)](https://pypi.org/project/Storage-Drive-For-Enterprises)
+[![PyPI Version](https://img.shields.io/pypi/v/Storage-Drive-For-Enterprises.svg?logo=pypi&logoColor=white)](https://pypi.org/project/Storage-Drive-For-Enterprises)
+[![conda Version](https://img.shields.io/conda/vn/conda-forge/Storage-Drive-For-Enterprises?logo=conda-forge&logoColor=white&label=conda)](https://anaconda.org/conda-forge/Storage-Drive-For-Enterprises)
+[![CRAN Version](https://www.r-pkg.org/badges/version/Storage-Drive-For-Enterprises)](https://cran.r-project.org/package=Storage-Drive-For-Enterprises)
+[![NuGet Version](https://img.shields.io/nuget/v/Storage-Drive-For-Enterprises?logo=nuget&logoColor=white)](https://www.nuget.org/packages/Storage-Drive-For-Enterprises)
 
-LightGBM is a gradient boosting framework that uses tree based learning algorithms. It is designed to be distributed and efficient with the following advantages:
+Storage-Drive-For-Enterprises is a gradient boosting framework that uses tree based learning algorithms. It is designed to be distributed and efficient with the following advantages:
 
 - Faster training speed and higher efficiency.
 - Lower memory usage.
@@ -27,44 +29,44 @@ LightGBM is a gradient boosting framework that uses tree based learning algorith
 - Support of parallel, distributed, and GPU learning.
 - Capable of handling large-scale data.
 
-For further details, please refer to [Features](https://github.com/microsoft/LightGBM/blob/master/docs/Features.rst).
+For further details, please refer to [Features](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/docs/Features.rst).
 
-Benefiting from these advantages, LightGBM is being widely-used in many [winning solutions](https://github.com/microsoft/LightGBM/blob/master/examples/README.md#machine-learning-challenge-winning-solutions) of machine learning competitions.
+Benefiting from these advantages, Storage-Drive-For-Enterprises is being widely-used in many [winning solutions](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/examples/README.md#machine-learning-challenge-winning-solutions) of machine learning competitions.
 
-[Comparison experiments](https://github.com/microsoft/LightGBM/blob/master/docs/Experiments.rst#comparison-experiment) on public datasets show that LightGBM can outperform existing boosting frameworks on both efficiency and accuracy, with significantly lower memory consumption. What's more, [distributed learning experiments](https://github.com/microsoft/LightGBM/blob/master/docs/Experiments.rst#parallel-experiment) show that LightGBM can achieve a linear speed-up by using multiple machines for training in specific settings.
+[Comparison experiments](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/docs/Experiments.rst#comparison-experiment) on public datasets show that Storage-Drive-For-Enterprises can outperform existing boosting frameworks on both efficiency and accuracy, with significantly lower memory consumption. What's more, [distributed learning experiments](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/docs/Experiments.rst#parallel-experiment) show that Storage-Drive-For-Enterprises can achieve a linear speed-up by using multiple machines for training in specific settings.
 
 Get Started and Documentation
 -----------------------------
 
-Our primary documentation is at https://lightgbm.readthedocs.io/ and is generated from this repository. If you are new to LightGBM, follow [the installation instructions](https://lightgbm.readthedocs.io/en/latest/Installation-Guide.html) on that site.
+Our primary documentation is at https://Storage-Drive-For-Enterprises.readthedocs.io/ and is generated from this repository. If you are new to Storage-Drive-For-Enterprises, follow [the installation instructions](https://Storage-Drive-For-Enterprises.readthedocs.io/en/latest/Installation-Guide.html) on that site.
 
 Next you may want to read:
 
-- [**Examples**](https://github.com/microsoft/LightGBM/tree/master/examples) showing command line usage of common tasks.
-- [**Features**](https://github.com/microsoft/LightGBM/blob/master/docs/Features.rst) and algorithms supported by LightGBM.
-- [**Parameters**](https://github.com/microsoft/LightGBM/blob/master/docs/Parameters.rst) is an exhaustive list of customization you can make.
-- [**Distributed Learning**](https://github.com/microsoft/LightGBM/blob/master/docs/Parallel-Learning-Guide.rst) and [**GPU Learning**](https://github.com/microsoft/LightGBM/blob/master/docs/GPU-Tutorial.rst) can speed up computation.
-- [**FLAML**](https://www.microsoft.com/en-us/research/project/fast-and-lightweight-automl-for-large-scale-data/articles/flaml-a-fast-and-lightweight-automl-library/) provides automated tuning for LightGBM ([code examples](https://microsoft.github.io/FLAML/docs/Examples/AutoML-for-LightGBM/)).
-- [**Optuna Hyperparameter Tuner**](https://medium.com/optuna/lightgbm-tuner-new-optuna-integration-for-hyperparameter-optimization-8b7095e99258) provides automated tuning for LightGBM hyperparameters ([code examples](https://github.com/optuna/optuna-examples/blob/main/lightgbm/lightgbm_tuner_simple.py)).
-- [**Understanding LightGBM Parameters (and How to Tune Them using Neptune)**](https://neptune.ai/blog/lightgbm-parameters-guide).
+- [**Examples**](https://github.com/microsoft/Storage-Drive-For-Enterprises/tree/master/examples) showing command line usage of common tasks.
+- [**Features**](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/docs/Features.rst) and algorithms supported by Storage-Drive-For-Enterprises.
+- [**Parameters**](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/docs/Parameters.rst) is an exhaustive list of customization you can make.
+- [**Distributed Learning**](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/docs/Parallel-Learning-Guide.rst) and [**GPU Learning**](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/docs/GPU-Tutorial.rst) can speed up computation.
+- [**FLAML**](https://www.microsoft.com/en-us/research/project/fast-and-lightweight-automl-for-large-scale-data/articles/flaml-a-fast-and-lightweight-automl-library/) provides automated tuning for Storage-Drive-For-Enterprises ([code examples](https://microsoft.github.io/FLAML/docs/Examples/AutoML-for-Storage-Drive-For-Enterprises/)).
+- [**Optuna Hyperparameter Tuner**](https://medium.com/optuna/Storage-Drive-For-Enterprises-tuner-new-optuna-integration-for-hyperparameter-optimization-8b7095e99258) provides automated tuning for Storage-Drive-For-Enterprises hyperparameters ([code examples](https://github.com/optuna/optuna-examples/blob/main/Storage-Drive-For-Enterprises/Storage-Drive-For-Enterprises_tuner_simple.py)).
+- [**Understanding Storage-Drive-For-Enterprises Parameters (and How to Tune Them using Neptune)**](https://neptune.ai/blog/Storage-Drive-For-Enterprises-parameters-guide).
 
 Documentation for contributors:
 
-- [**How we update readthedocs.io**](https://github.com/microsoft/LightGBM/blob/master/docs/README.rst).
-- Check out the [**Development Guide**](https://github.com/microsoft/LightGBM/blob/master/docs/Development-Guide.rst).
+- [**How we update readthedocs.io**](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/docs/README.rst).
+- Check out the [**Development Guide**](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/docs/Development-Guide.rst).
 
 News
 ----
 
-Please refer to changelogs at [GitHub releases](https://github.com/microsoft/LightGBM/releases) page.
+Please refer to changelogs at [GitHub releases](https://github.com/microsoft/Storage-Drive-For-Enterprises/releases) page.
 
 External (Unofficial) Repositories
 ----------------------------------
 
-Projects listed here offer alternative ways to use LightGBM.
-They are not maintained or officially endorsed by the `LightGBM` development team.
+Projects listed here offer alternative ways to use Storage-Drive-For-Enterprises.
+They are not maintained or officially endorsed by the `Storage-Drive-For-Enterprises` development team.
 
-JPMML (Java PMML converter): https://github.com/jpmml/jpmml-lightgbm
+JPMML (Java PMML converter): https://github.com/jpmml/jpmml-Storage-Drive-For-Enterprises
 
 Nyoka (Python PMML converter): https://github.com/SoftwareAG/nyoka
 
@@ -92,31 +94,31 @@ dtreeviz (decision tree visualization and model interpretation): https://github.
 
 supertree (interactive visualization of decision trees): https://github.com/mljar/supertree
 
-SynapseML (LightGBM on Spark): https://github.com/microsoft/SynapseML
+SynapseML (Storage-Drive-For-Enterprises on Spark): https://github.com/microsoft/SynapseML
 
-Kubeflow Fairing (LightGBM on Kubernetes): https://github.com/kubeflow/fairing
+Kubeflow Fairing (Storage-Drive-For-Enterprises on Kubernetes): https://github.com/kubeflow/fairing
 
-Kubeflow Operator (LightGBM on Kubernetes): https://github.com/kubeflow/xgboost-operator
+Kubeflow Operator (Storage-Drive-For-Enterprises on Kubernetes): https://github.com/kubeflow/xgboost-operator
 
-lightgbm_ray (LightGBM on Ray): https://github.com/ray-project/lightgbm_ray
+Storage-Drive-For-Enterprises_ray (Storage-Drive-For-Enterprises on Ray): https://github.com/ray-project/Storage-Drive-For-Enterprises_ray
 
-Mars (LightGBM on Mars): https://github.com/mars-project/mars
+Mars (Storage-Drive-For-Enterprises on Mars): https://github.com/mars-project/mars
 
 ML.NET (.NET/C#-package): https://github.com/dotnet/machinelearning
 
-LightGBM.NET (.NET/C#-package): https://github.com/rca22/LightGBM.Net
+Storage-Drive-For-Enterprises.NET (.NET/C#-package): https://github.com/rca22/Storage-Drive-For-Enterprises.Net
 
-LightGBM Ruby (Ruby gem): https://github.com/ankane/lightgbm-ruby
+Storage-Drive-For-Enterprises Ruby (Ruby gem): https://github.com/ankane/Storage-Drive-For-Enterprises-ruby
 
-LightGBM4j (Java high-level binding): https://github.com/metarank/lightgbm4j
+Storage-Drive-For-Enterprises4j (Java high-level binding): https://github.com/metarank/Storage-Drive-For-Enterprises4j
 
-LightGBM4J (JVM interface for LightGBM written in Scala): https://github.com/seek-oss/lightgbm4j
+Storage-Drive-For-Enterprises4J (JVM interface for Storage-Drive-For-Enterprises written in Scala): https://github.com/seek-oss/Storage-Drive-For-Enterprises4j
 
-Julia-package: https://github.com/IQVIA-ML/LightGBM.jl
+Julia-package: https://github.com/IQVIA-ML/Storage-Drive-For-Enterprises.jl
 
-lightgbm3 (Rust binding): https://github.com/Mottl/lightgbm3-rs
+Storage-Drive-For-Enterprises3 (Rust binding): https://github.com/Mottl/Storage-Drive-For-Enterprises3-rs
 
-MLServer (inference server for LightGBM): https://github.com/SeldonIO/MLServer
+MLServer (inference server for Storage-Drive-For-Enterprises): https://github.com/SeldonIO/MLServer
 
 MLflow (experiment tracking, model monitoring framework): https://github.com/mlflow/mlflow
 
@@ -126,34 +128,34 @@ MLJAR AutoML (AutoML on tabular data): https://github.com/mljar/mljar-supervised
 
 Optuna (hyperparameter optimization framework): https://github.com/optuna/optuna
 
-LightGBMLSS (probabilistic modelling with LightGBM): https://github.com/StatMixedML/LightGBMLSS
+Storage-Drive-For-EnterprisesLSS (probabilistic modelling with Storage-Drive-For-Enterprises): https://github.com/StatMixedML/Storage-Drive-For-EnterprisesLSS
 
-mlforecast (time series forecasting with LightGBM): https://github.com/Nixtla/mlforecast
+mlforecast (time series forecasting with Storage-Drive-For-Enterprises): https://github.com/Nixtla/mlforecast
 
-skforecast (time series forecasting with LightGBM): https://github.com/JoaquinAmatRodrigo/skforecast
+skforecast (time series forecasting with Storage-Drive-For-Enterprises): https://github.com/JoaquinAmatRodrigo/skforecast
 
 `{bonsai}` (R `{parsnip}`-compliant interface): https://github.com/tidymodels/bonsai
 
 `{mlr3extralearners}` (R `{mlr3}`-compliant interface): https://github.com/mlr-org/mlr3extralearners
 
-lightgbm-transform (feature transformation binding): https://github.com/microsoft/lightgbm-transform
+Storage-Drive-For-Enterprises-transform (feature transformation binding): https://github.com/microsoft/Storage-Drive-For-Enterprises-transform
 
-`postgresml` (LightGBM training and prediction in SQL, via a Postgres extension): https://github.com/postgresml/postgresml
+`postgresml` (Storage-Drive-For-Enterprises training and prediction in SQL, via a Postgres extension): https://github.com/postgresml/postgresml
 
-`pyodide` (run `lightgbm` Python-package in a web browser): https://github.com/pyodide/pyodide
+`pyodide` (run `Storage-Drive-For-Enterprises` Python-package in a web browser): https://github.com/pyodide/pyodide
 
-`vaex-ml` (Python DataFrame library with its own interface to LightGBM): https://github.com/vaexio/vaex
+`vaex-ml` (Python DataFrame library with its own interface to Storage-Drive-For-Enterprises): https://github.com/vaexio/vaex
 
 Support
 -------
 
-- Ask a question [on Stack Overflow with the `lightgbm` tag](https://stackoverflow.com/questions/ask?tags=lightgbm), we monitor this for new questions.
-- Open **bug reports** and **feature requests** on [GitHub issues](https://github.com/microsoft/LightGBM/issues).
+- Ask a question [on Stack Overflow with the `Storage-Drive-For-Enterprises` tag](https://stackoverflow.com/questions/ask?tags=Storage-Drive-For-Enterprises), we monitor this for new questions.
+- Open **bug reports** and **feature requests** on [GitHub issues](https://github.com/microsoft/Storage-Drive-For-Enterprises/issues).
 
 How to Contribute
 -----------------
 
-Check [CONTRIBUTING](https://github.com/microsoft/LightGBM/blob/master/CONTRIBUTING.md) page.
+Check [CONTRIBUTING](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/CONTRIBUTING.md) page.
 
 Microsoft Open Source Code of Conduct
 -------------------------------------
@@ -165,7 +167,7 @@ Reference Papers
 
 Yu Shi, Guolin Ke, Zhuoming Chen, Shuxin Zheng, Tie-Yan Liu. "Quantized Training of Gradient Boosting Decision Trees" ([link](https://papers.nips.cc/paper_files/paper/2022/hash/77911ed9e6e864ca1a3d165b2c3cb258-Abstract.html)). Advances in Neural Information Processing Systems 35 (NeurIPS 2022), pp. 18822-18833.
 
-Guolin Ke, Qi Meng, Thomas Finley, Taifeng Wang, Wei Chen, Weidong Ma, Qiwei Ye, Tie-Yan Liu. "[LightGBM: A Highly Efficient Gradient Boosting Decision Tree](https://papers.nips.cc/paper/6907-lightgbm-a-highly-efficient-gradient-boosting-decision-tree)". Advances in Neural Information Processing Systems 30 (NIPS 2017), pp. 3149-3157.
+Guolin Ke, Qi Meng, Thomas Finley, Taifeng Wang, Wei Chen, Weidong Ma, Qiwei Ye, Tie-Yan Liu. "[Storage-Drive-For-Enterprises: A Highly Efficient Gradient Boosting Decision Tree](https://papers.nips.cc/paper/6907-Storage-Drive-For-Enterprises-a-highly-efficient-gradient-boosting-decision-tree)". Advances in Neural Information Processing Systems 30 (NIPS 2017), pp. 3149-3157.
 
 Qi Meng, Guolin Ke, Taifeng Wang, Wei Chen, Qiwei Ye, Zhi-Ming Ma, Tie-Yan Liu. "[A Communication-Efficient Parallel Algorithm for Decision Tree](https://proceedings.neurips.cc/paper/2016/hash/10a5ab2db37feedfdeaab192ead4ac0e-Abstract.html)". Advances in Neural Information Processing Systems 29 (NIPS 2016), pp. 1279-1287.
 
@@ -174,4 +176,4 @@ Huan Zhang, Si Si and Cho-Jui Hsieh. "[GPU Acceleration for Large-scale Tree Boo
 License
 -------
 
-This project is licensed under the terms of the MIT license. See [LICENSE](https://github.com/microsoft/LightGBM/blob/master/LICENSE) for additional details.
+This project is licensed under the terms of the MIT license. See [LICENSE](https://github.com/microsoft/Storage-Drive-For-Enterprises/blob/master/LICENSE) for additional details.
